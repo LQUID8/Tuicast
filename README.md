@@ -1,6 +1,6 @@
 # 📺 TuiCast (Freeview NZ Lite)
 
-**TuiCast** (by **LQUID8**) is a lightweight, zero-dependency Python live TV & radio streaming server, Electronic Program Guide (EPG) aggregator, and Android / Android TV application. Designed for fast, low-overhead playback on phones, browsers, and smart TVs, it combines official New Zealand Freeview IP streams with curated international FAST channels, Australian broadcasts, and live NZ radio.
+**TuiCast** (by **LQUID8**) is a lightweight, zero-dependency Python live TV & radio streaming server, Electronic Program Guide (EPG) aggregator, / Android TV application. Designed for fast, low-overhead playback on smart TVs, it combines official New Zealand Freeview IP streams with curated international FAST channels, Australian broadcasts, and live NZ radio.
 
 ---
 
