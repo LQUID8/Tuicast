@@ -48,9 +48,58 @@
 
 ## 🚀 Getting Started
 
-### 1. Run the Python Server (Desktop / LAN)
+## 📺 How to Install TuiCast on Your TV (Android TV / Google TV)
 
-No dependencies are needed. Simply run `server.py` with Python 3:
+You can easily install **TuiCast** on any Android TV, Google TV, Nvidia Shield, Xiaomi Mi Box, or Fire TV device using a USB flash drive.
 
-```bash
-python3 server.py
+### Prerequisites
+- A **USB flash drive** (formatted as `FAT32` or `exFAT`)
+- A computer or phone to copy the file onto the USB drive
+- The **`TuiCast.apk`** file (from the [Releases](../../releases) page)
+- A basic file manager app on your TV (e.g., **File Commander**, **X-plore File Manager**, or **FX File Explorer** from the Google Play Store)
+
+---
+
+### Step 1: Copy `TuiCast.apk` to a USB Drive
+1. Download **`TuiCast.apk`** onto your computer.
+2. Plug your USB flash drive into your computer.
+3. Copy **`TuiCast.apk`** directly onto the main (root) folder of the USB drive so it is easy to find.
+4. Safely eject the USB drive from your computer.
+
+---
+
+### Step 2: Allow Unknown App Installations on Your TV
+Before installing an APK from a USB drive, you need to give your TV's file manager permission to install apps:
+
+1. Plug the USB drive into an available **USB port** on the back or side of your TV (or streaming box).
+2. On your TV home screen, go to **Settings** (gear icon ⚙️).
+3. Navigate to **Apps** → **Security & Restrictions** (on some TVs, this is under **Device Preferences** → **Security & Restrictions** or **Privacy**).
+4. Select **Unknown Sources** (or **Install Unknown Apps**).
+5. Find your **File Manager app** (e.g., *X-plore* or *File Commander*) and toggle it **ON**.
+
+> *Note: If you don't have a file manager installed yet, open the Google Play Store on your TV and install a free one like **X-plore File Manager** or **File Commander** first.*
+
+---
+
+### Step 3: Install `TuiCast.apk` from the USB Drive
+1. Open your **File Manager app** on the TV.
+2. Select your **USB Drive** from the storage list on the left/main screen.
+3. Locate and click on **`TuiCast.apk`**.
+4. When prompted with *"Do you want to install this application?"*, select **Install**.
+5. Once installation finishes, select **Open** (or **Done** to safely unplug your USB drive first).
+
+---
+
+### Step 4: Launching TuiCast
+- **TuiCast** includes native **Android TV Leanback** support, meaning its banner icon will appear directly in your TV's **Apps** row/drawer.
+- On first launch, allow network access if prompted, and use your TV remote's **D-Pad**, **Channel Up/Down**, or **Number Pad (`0–9`)** to browse and watch!
+
+---
+
+### 💡 Alternative: No USB Port on Your TV? (Wireless Transfer)
+If you are using a streaming stick without a USB port (such as a Chromecast with Google TV):
+1. Install the **Send Files to TV** app on both your **Android phone** and your **TV** (available on the Google Play Store).
+2. Make sure both devices are connected to the **same Wi-Fi network**.
+3. Open the app on your TV and select **Receive**.
+4. Open the app on your phone, select **Send**, and choose **`TuiCast.apk`**.
+5. Once received on the TV, open the file and click **Install** (ensure *Install Unknown Apps* is enabled for *Send Files to TV* in your TV settings).
